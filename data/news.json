@@ -1,5 +1,133 @@
 [
   {
+    "region": "神戸",
+    "title": "津梁ファンド、OISTの研究成果を元に設立された創薬スタートアップ Surzen Biotherapeutics へ出資 - ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVU82dkV1X2JJckNwTXJlWmJhd0ZOcktYZW9NTkExQnlfQzJsRm1HT2RmU2szYTJzeVluM2NIaTN0Z3l3cHRjOTVfSjZDcXEtM3hUbElUbGZRc2VRRlFvSnNnSEJ4ZWdV?oc=5",
+    "date": "Fri, 11 Dec 2026 11:45:34 GMT",
+    "timestamp": 1796989534.0,
+    "publisher": "ニコニコニュース",
+    "search_source": "地域経済全般"
+  },
+  {
+    "region": "鶴岡",
+    "title": "国際観光施設協会、「AI時代に挑戦を」 講演と忘年交歓会開く - 株式会社旅行新聞新社",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RRkU5VnhMck5ZbURHeHlzQThKdE9PQWdkcDlRdHV3ZEF1WEV5N0hMeGhra3FoVUZIN2EybHB3TjV0bFEtSG9sVHpEbGhhQQ?oc=5",
+    "date": "Fri, 11 Dec 2026 07:03:48 GMT",
+    "timestamp": 1796972628.0,
+    "publisher": "株式会社旅行新聞新社",
+    "search_source": "鶴岡サイエンスパーク"
+  },
+  {
+    "region": "米子",
+    "title": "企業の95%超が障がい者雇用に課題、約5社に1社が戦力化に向けた工夫「できていない」 - 産経ニュース",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ET0Fsdi1PRHdxdXoxSkpnaE5TeUFCTnl3aE5rOE1sbDBtc2ZDR1Z4OXNzSWFubk5ua2ViYjY0RGk3eFc3UjRPd2dza0dXRjFEOHdrRS1CNHY5SHlkdzg3VTZWQWZ3NVhSV2dnLU9VcHlRN2RDeHhqcEc4QQ?oc=5",
+    "date": "Fri, 11 Dec 2026 06:00:00 GMT",
+    "timestamp": 1796968800.0,
+    "publisher": "産経ニュース",
+    "search_source": "地域経済全般"
+  },
+  {
+    "region": "オウル",
+    "title": "Oulussa pöhisee taas – start-up-yritykset tähtäävät maailmalle allianssiyhteistyön tukemana - Kaleva",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNm9kOUdCZ09TUUFFNW9yS1hzcVFqLWhMN1RDSzZaRkdYekdTOFNxZFdsV2FuYXhFWl9oUXJDem1MQW5INWtIbDN1WFVMS2hTWHlGeThjbUNjT1NQdXJadzBqQTNiS3A3WWhoR05Rdi00blpOVnBwR0NUQVJnQVh5NHNKbXZ2a3M?oc=5",
+    "date": "Fri, 11 Dec 2026 04:00:00 GMT",
+    "timestamp": 1796961600.0,
+    "publisher": "Kaleva",
+    "search_source": "BusinessOulu",
+    "title_ja": "オウルが再び活気づく――スタートアップ企業がアライアンス協力のもと世界を目指す"
+  },
+  {
+    "region": "鶴岡",
+    "title": "2026年度　年末年始の休業日のお知らせ",
+    "url": "https://tsuruoka-sp.jp/information/4344/",
+    "date": "2026-12-10",
+    "timestamp": 1796904000.0,
+    "publisher": "鶴岡サイエンスパーク News",
+    "search_source": "鶴岡サイエンスパーク News",
+    "official_mandatory": true
+  },
+  {
+    "region": "米子",
+    "title": "【地域の注目企業図鑑 “エール”】大胆な業務改革で人口減乗り越え 不動産会社ウチダレック、休業日変更や案内にタクシー利用 - ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdC1pZmlqM08ySnA4NjR6NjA5aGQxbHk1UklOVFpxMzA3Zm1mVkhUUDNEU085MG9PQXlUd3djQ2xZZjZkSzU0dDMyUHpaQV9oeFAxVHJDV09ZOXpPWXA0OGd2V0NBLTExaDdrS0t1WU9QSV94TkE?oc=5",
+    "date": "Thu, 10 Dec 2026 01:45:31 GMT",
+    "timestamp": 1796867131.0,
+    "publisher": "ニコニコニュース",
+    "search_source": "地域経済全般"
+  },
+  {
+    "region": "オウル",
+    "title": "\"Oulu on ikuisesti rakas kotikaupunkini\" – Maalivahtilegenda Tinja-Riikka Korpelan pitkä ura ammattilaisena on nyt päättynyt - Kaleva",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGpQYjhVNFVfX0hRdFNSZ1RLRWxtUDdOa3dZQVVJOHNxYVBocFR1VURyVjZIN0h3aGtZdEtyS0FxNWJfTUdyQmVmWW5kLUJHdWZ3Mmk0TWxJd3hKSWlqM0R1ZjNCRzB1WndVVVBQckJEQmg5S1BNaXNTQ0hTcFFTMVVzNjN5QmFS?oc=5",
+    "date": "Wed, 09 Dec 2026 17:00:00 GMT",
+    "timestamp": 1796835600.0,
+    "publisher": "Kaleva",
+    "search_source": "Kaleva",
+    "title_ja": "「オウルは永遠に愛する私の故郷」—GKのレジェンド、ティンヤ＝リーッカ・コルペラの長いプロキャリアが幕を閉じる"
+  },
+  {
+    "region": "オウル",
+    "title": "Got an idea? Here's how to find out if it's a business",
+    "url": "https://www.businessoulu.com/en/news/got-an-idea-heres-how-to-find-out-if-its-a-business/",
+    "date": "2026-12-09",
+    "timestamp": 1796817600.0,
+    "publisher": "BusinessOulu Good news (EN)",
+    "search_source": "BusinessOulu Good news (EN)",
+    "official_mandatory": true,
+    "title_ja": "アイデアがあるなら：それがビジネスになるかを見極める方法"
+  },
+  {
+    "region": "オウル",
+    "title": "Tekoäly muuttaa ohjelmistotuotantoa — Pohjois-Pohjanmaalla...",
+    "url": "https://www.businessoulu.com/uutiset/tekoaly-muuttaa-ohjelmistotuotantoa-pohjois-pohjanmaalla-ennakoitiin-alan-tulevaisuuden-osaamistarpeita/",
+    "date": "2026-12-09",
+    "timestamp": 1796817600.0,
+    "publisher": "BusinessOulu Hyviä uutisia (FI)",
+    "search_source": "BusinessOulu Hyviä uutisia (FI)",
+    "official_mandatory": true,
+    "title_ja": "AIがソフトウェア開発を変革する — 北ポフヤンマー県では..."
+  },
+  {
+    "region": "米子",
+    "title": "＜再放送決定＞「病院ラジオ」～鳥取大学医学部附属病院編～ - NHK",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DeUo3Z1dHWVltR0R5Qjh5YldhdFJHWmZLMWVTR0g0WDZSY3BWLTlxWUVSaGdSb0dteVpiUHl3U1A0Z1ItN1dVOTZkeXJtaWFaamRoSzRVQU5sYXJsSWZJb25wN2dnUQ?oc=5",
+    "date": "Wed, 09 Dec 2026 03:38:01 GMT",
+    "timestamp": 1796787481.0,
+    "publisher": "NHK",
+    "search_source": "鳥取大学"
+  },
+  {
+    "region": "神戸",
+    "title": "【JPIセミナー】厚生労働省「医薬品産業振興に向けた施策と今後のビジョン」1月14日(木)開催 - ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52MGltOHFYMUtoUm9vSzlNV25ScmZLc25XeWlGWlFvaG5JZVIybkxOUnNYUFV2Q094SEJKN2xERUdsNTg1OFlRYlF6TUllYTBmdjR3QjdRSE9sX3FabmxqRlM5SmFaSzB3TWY1M0lUdWRHbnd3cWc?oc=5",
+    "date": "Tue, 08 Dec 2026 17:51:09 GMT",
+    "timestamp": 1796752269.0,
+    "publisher": "ニコニコニュース",
+    "search_source": "地域経済全般"
+  },
+  {
+    "region": "オウル",
+    "title": "Hyppy tutusta ja turvallisesta tuntemattomaan",
+    "url": "https://www.businessoulu.com/uutiset/hyppy-tutusta-ja-turvallisesta-tuntemattomaan/",
+    "date": "2026-12-08",
+    "timestamp": 1796731200.0,
+    "publisher": "BusinessOulu Hyviä uutisia (FI)",
+    "search_source": "BusinessOulu Hyviä uutisia (FI)",
+    "official_mandatory": true,
+    "title_ja": "慣れ親しんだ安全な場所から未知の世界への跳躍"
+  },
+  {
+    "region": "オウル",
+    "title": "Osaamista kasvaville aloille - Esittelyssä lyhyet työvoimakoulutukset",
+    "url": "https://www.businessoulu.com/uutiset/osaamista-kasvaville-aloille-esittelyssa-lyhyet-tyovoimakoulutukset/",
+    "date": "2026-12-08",
+    "timestamp": 1796731200.0,
+    "publisher": "BusinessOulu Hyviä uutisia (FI)",
+    "search_source": "BusinessOulu Hyviä uutisia (FI)",
+    "official_mandatory": true,
+    "title_ja": "成長分野に向けたスキルアップ ― 短期職業訓練のご紹介"
+  },
+  {
     "region": "鶴岡",
     "title": "寒河江高校（二年次探究コース）の生徒様が鶴岡サイエンスパークを訪問、当社の事業紹介を行いました - PR TIMES",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BdjB4T1IzMXhzOElqMlE2XzluWnJFRlAyNmdoZEUwbWdLdURYUmFHanlWODI0bkJ1enRieDVONmpEb3VabjRzbHg1aWNKQ3JWTVZBZHN2OUVPVzY1NlcyRFE4ZG12M2NRdkE?oc=5",
@@ -46,6 +174,34 @@
     "search_source": "BusinessOulu Hyviä uutisia (FI)",
     "official_mandatory": true,
     "title_ja": "Työn Taitajat（テュオン・タイヤヤット）、企業、進路指導教員の連携により、若者の就業準備能力を強化する"
+  },
+  {
+    "region": "オウル",
+    "title": "Glesysin uuden Oulun datakeskuskampuksen ensimmäinen vaihe on valmis",
+    "url": "https://www.businessoulu.com/uutiset/glesysin-uuden-oulun-datakeskuskampuksen-ensimmainen-vaihe-on-valmis/",
+    "date": "2026-12-07",
+    "timestamp": 1796644800.0,
+    "publisher": "BusinessOulu Hyviä uutisia (FI)",
+    "search_source": "BusinessOulu Hyviä uutisia (FI)",
+    "official_mandatory": true
+  },
+  {
+    "region": "鶴岡",
+    "title": "【地域の産業をつなぐ新たなパートナーシップへ】サリバテック、「鶴岡サイエンスパーク企業との連携促進セミナー」に登壇 - 福島民報デジタル",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SaU9Mcm5PNUg4RlVHelNlc3ZkRFlMRUdjb216SHV0M056S3l5OExqcS02eUl5V3NDb2hMdmlnd1Jwcm9pZnhmT1NON1V3YkxVc2g2a082d3g0Zy1qOUVQOW5TandWaGs?oc=5",
+    "date": "Mon, 07 Dec 2026 11:18:58 GMT",
+    "timestamp": 1796642338.0,
+    "publisher": "福島民報デジタル",
+    "search_source": "慶應義塾大学先端生命科学研究所"
+  },
+  {
+    "region": "鶴岡",
+    "title": "【地域の産業をつなぐ新たなパートナーシップへ】サリバテック、「鶴岡サイエンスパーク企業との連携促進セミナー」に登壇 - 時事ドットコム",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05eEhxUDVzTEdVcUt6by1rak5PNS1OVUNiR3BXUlZ5VjMzY1B2Z1ZuV25qWURvbC1MVVdPNDJsam9pT29xT0cxN2tPUGdROTJkQkNGUUZqSnlNSDRNODhFZFdkNHFqblZPTGow?oc=5",
+    "date": "Mon, 07 Dec 2026 08:16:00 GMT",
+    "timestamp": 1796631360.0,
+    "publisher": "時事ドットコム",
+    "search_source": "鶴岡サイエンスパーク"
   },
   {
     "region": "鶴岡",
